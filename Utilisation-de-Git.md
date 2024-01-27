@@ -10,6 +10,7 @@ The `git status` command shows the status of your working directory and staging 
 
 ```bash
 git status
+```
 
 ### `git add`
 
@@ -18,7 +19,7 @@ The git add command adds changes in your working directory to the staging area. 
 ```bash
 git add <file>        # Add a specific file
 git add .             # Add all changes
-
+```
 
 ### `git reset`
 
@@ -27,6 +28,7 @@ The git reset command is used to unstage changes. It can unstage specific files 
 ```bash
 git reset <file>      # Unstage a specific file
 git reset             # Unstage all changes
+```
 
 ### `git commit -m`
 
@@ -34,6 +36,7 @@ The git commit command records changes to the repository. The -m flag allows you
 
 ```bash
 git commit -m "Your commit message"
+```
 
 ### `git pull`
 
@@ -41,12 +44,14 @@ The git pull command fetches changes from a remote repository and merges them in
 
 ```bash
 git pull origin master  # Fetch and merge changes from the remote 'master' branch
+```
 
 ### `git push`
 The git push command uploads your local changes to a remote repository.
 
 ```bash
 git push origin master  # Push changes to the remote 'master' branch
+```
 
 ### `git clone`
 
@@ -54,6 +59,7 @@ The git clone command creates a copy of a remote repository on your local machin
 
 ```bash
 git clone <repository_url>  # Clone a remote repository to your local machine
+```
 
 ### Staged and Unstaged Changes
 
