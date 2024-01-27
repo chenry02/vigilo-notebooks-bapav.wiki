@@ -1,5 +1,3 @@
-# Git Basics: A Quick Guide
-
 ## Introduction
 
 Git is a distributed version control system that helps you track changes in your project. It allows collaboration with others and maintains a history of your project. Here's a quick guide to some essential Git commands.
