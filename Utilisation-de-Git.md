@@ -63,9 +63,9 @@ git clone <repository_url>  # Clone a remote repository to your local machine
 
 ### Staged and Unstaged Changes
 
-    Unstaged Changes: These are modifications made to files that Git is aware of, but they are not marked for the next commit. Use git status to see unstaged changes.
+Unstaged Changes: These are modifications made to files that Git is aware of, but they are not marked for the next commit. Use git status to see unstaged changes.
 
-    Staged Changes: After using git add, changes are staged. Staged changes are ready to be committed. Use git status to view staged changes.
+Staged Changes: After using git add, changes are staged. Staged changes are ready to be committed. Use git status to view staged changes.
 
 ### Conclusion
 
