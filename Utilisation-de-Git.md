@@ -11,62 +11,56 @@ The `git status` command shows the status of your working directory and staging 
 ```bash
 git status
 
-git add
+### `git add`
 
 The git add command adds changes in your working directory to the staging area. This prepares them for the next commit.
 
-bash
-
+```bash
 git add <file>        # Add a specific file
 git add .             # Add all changes
 
-git reset
+
+### `git reset`
 
 The git reset command is used to unstage changes. It can unstage specific files or reset the entire staging area.
 
-bash
-
+```bash
 git reset <file>      # Unstage a specific file
 git reset             # Unstage all changes
 
-git commit -m
+### `git commit -m`
 
 The git commit command records changes to the repository. The -m flag allows you to add a commit message directly from the command line.
 
-bash
-
+```bash
 git commit -m "Your commit message"
 
-git pull
+### `git pull`
 
 The git pull command fetches changes from a remote repository and merges them into your local branch.
 
-bash
-
+```bash
 git pull origin master  # Fetch and merge changes from the remote 'master' branch
 
-git push
-
+### `git push`
 The git push command uploads your local changes to a remote repository.
 
-bash
-
+```bash
 git push origin master  # Push changes to the remote 'master' branch
 
-git clone
+### `git clone`
 
 The git clone command creates a copy of a remote repository on your local machine.
 
-bash
-
+```bash
 git clone <repository_url>  # Clone a remote repository to your local machine
 
-Understanding Staged and Unstaged Changes
+### Staged and Unstaged Changes
 
     Unstaged Changes: These are modifications made to files that Git is aware of, but they are not marked for the next commit. Use git status to see unstaged changes.
 
     Staged Changes: After using git add, changes are staged. Staged changes are ready to be committed. Use git status to view staged changes.
 
-Conclusion
+### Conclusion
 
 These commands form the foundation for using Git efficiently. Understanding how to stage and commit changes, as well as pulling and pushing from/to remote repositories, is crucial for effective collaboration and version control. Explore further Git functionalities as needed for your projects.
