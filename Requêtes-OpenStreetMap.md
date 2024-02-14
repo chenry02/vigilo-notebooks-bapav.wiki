@@ -1,1 +1,1 @@
-A remplir
+[Ressource](https://wiki.openstreetmap.org/wiki/Map_features#Education)
