@@ -108,6 +108,61 @@ Once done, select the repository in the sidebar to view its contents.
 
 ### In Mac
 
+Note that you can also use SourceTree in Mac. In this case, please refer to the Windows part of the tutorial. 
+
+##### Step 1: Open Terminal and install git
+
+Open the Terminal application on your Mac. You can find it in the `/Applications/Utilities/` folder, or you can search for it using Spotlight (`Cmd + Space`) and install git if not installed already using `brew install git`
+
+#### Step 2: Configure Git (If Not Already Configured)
+
+Before you clone a repository for the first time, make sure Git is configured with your user name and email address. Run the following commands, replacing `Your Name` and `your_email@example.com` with your information:
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "your_email@example.com"
+```
+
+#### Step 3: Navigate to Your Project Directory
+
+Decide where you want to clone the repository on your local machine. Use the `cd` (change directory) command to navigate to your desired directory. For example, to change to the Documents directory, you would use:
+
+```bash
+cd ~/Documents
+```
+
+#### Step 4: Clone the Repository
+
+First, you need the URL of the Git repository you wish to clone. This is usually provided on the repository's page on platforms like GitHub, GitLab, or Bitbucket.
+
+1. Once you have the repository URL, use the following command to clone it:
+
+```bash
+git clone <repository-url>
+```
+
+Replace `<repository-url>` with the actual URL of the repository. For example:
+
+```bash
+git clone https://github.com/exampleuser/example-repo.git
+```
+
+2. Press Enter. Git will start cloning the repository to your specified directory. Wait until the process is complete.
+
+#### Step 5: Navigate to the Repository
+
+Once the cloning process is complete, navigate to the newly created directory (which has the same name as the repository by default) using the `cd` command:
+
+```bash
+cd example-repo
+```
+
+Replace `example-repo` with the name of your repository.
+
+#### Step 6: Explore the Repository
+
+Now that you have cloned the repository, you can start exploring its contents. Use commands like `ls` to list files and directories, and `git log` to see the commit history.
+
 
 
 
