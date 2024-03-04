@@ -73,6 +73,39 @@ Staged Changes: After using git add, changes are staged. Staged changes are read
 
 ### In Windows
 
+
+#### **Step 1: Install and launch SourceTree**
+
+Install and open SourceTree. Follow the setup wizard if it's your first time.
+
+#### **Step 2: Add a Remote Repository**
+
+1. Click **New** (or the "+" sign) in the top left corner, then select **Clone from URL**.
+2. A dialog appears for repository details.
+
+#### **Step 3: Obtain the Repository's URL**
+
+- Find the URL of the Git repository to clone (usually found on GitHub, GitLab, Bitbucket, etc.).
+- On GitHub: Go to the repository page, click **Code**, and copy the URL under "Clone with HTTPS".
+
+#### **Step 4: Clone the Repository**
+
+1. **Source Path / URL**: Paste the repository URL.
+2. **Destination Path**: Choose where to store the repository locally.
+3. **Name**: Auto-filled based on the URL, but editable.
+4. Click **Clone**.
+
+#### **Step 5: Explore the Repository**
+
+Once done, select the repository in the sidebar to view its contents.
+
+#### **Additional Tips**
+
+- **Fetching Updates**: Right-click the repository name > **Fetch from** > **Origin**.
+- **Pulling Changes**: Right-click the repository name > **Pull from** > **Origin**.
+- **Pushing Changes**: After committing, right-click the repository name > **Push to** > **Origin**.
+
+
 ### In Mac
 
 
