@@ -2,6 +2,8 @@
 
 Git is a distributed version control system that helps you track changes in your project. It allows collaboration with others and maintains a history of your project. Here's a quick guide to some essential Git commands.
 
+## Main Git commands
+
 ### `git status`
 
 The `git status` command shows the status of your working directory and staging area. It provides information on tracked and untracked files, as well as changes that are staged or unstaged.
@@ -59,12 +61,23 @@ The git clone command creates a copy of a remote repository on your local machin
 git clone <repository_url>  # Clone a remote repository to your local machine
 ```
 
-### Staged and Unstaged Changes
+## Staged and Unstaged Changes
 
 Unstaged Changes: These are modifications made to files that Git is aware of, but they are not marked for the next commit. Use git status to see unstaged changes.
 
 Staged Changes: After using git add, changes are staged. Staged changes are ready to be committed. Use git status to view staged changes.
 
-### Conclusion
+## First use of a git repository
+
+### In Linux
+
+### In Windows
+
+### In Mac
+
+
+
+
+## Conclusion
 
 These commands form the foundation for using Git efficiently. Understanding how to stage and commit changes, as well as pulling and pushing from/to remote repositories, is crucial for effective collaboration and version control. Explore further Git functionalities as needed for your projects.
