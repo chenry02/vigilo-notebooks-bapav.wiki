@@ -71,6 +71,86 @@ Staged Changes: After using git add, changes are staged. Staged changes are read
 
 ### In Linux
 
+#### Step 1: Open Terminal
+
+Open the Terminal application on your Linux system. You can usually find it in your applications menu or launch it using a shortcut, often `Ctrl + Alt + T`.
+
+#### Step 2: Install Git (If Not Already Installed)
+
+Before you start, ensure that Git is installed on your system. You can check if Git is installed and its version by typing:
+
+```bash
+git --version
+```
+
+If Git is not installed, you can install it using your distribution's package manager. For Debian/Ubuntu-based systems, use:
+
+```bash
+sudo apt update
+sudo apt install git
+```
+
+For Fedora:
+
+```bash
+sudo dnf install git
+```
+
+For CentOS:
+
+```bash
+sudo yum install git
+```
+
+#### Step 3: Configure Git (If Not Already Configured)
+
+It's a good practice to configure Git with your username and email address if you haven't done so already. Replace `Your Name` and `your_email@example.com` with your information:
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "your_email@example.com"
+```
+
+#### Step 4: Navigate to Your Project Directory
+
+Choose where you want to clone the repository and use the `cd` command to navigate to that directory. For example, to change to the Documents directory, you would use:
+
+```bash
+cd ~/Documents
+```
+
+#### Step 5: Clone the Repository
+
+Obtain the URL of the Git repository you wish to clone. This URL is provided on the repository's page on platforms like GitHub, GitLab, or Bitbucket.
+
+To clone the repository, use:
+
+```bash
+git clone <repository-url>
+```
+
+Replace `<repository-url>` with the actual URL of the repository. For example:
+
+```bash
+git clone https://github.com/exampleuser/example-repo.git
+```
+
+Wait for the cloning process to complete.
+
+#### Step 6: Navigate to the Repository Directory
+
+After cloning, navigate into the newly created directory (which has the same name as the repository by default) using:
+
+```bash
+cd example-repo
+```
+
+Replace `example-repo` with the name of your repository.
+
+#### Step 7: Explore Your Repository
+
+You can now start exploring the repository. Use `ls` to list files and directories, and `git log` to view the commit history.
+
 ### In Windows
 
 
@@ -110,7 +190,7 @@ Once done, select the repository in the sidebar to view its contents.
 
 Note that you can also use SourceTree in Mac. In this case, please refer to the Windows part of the tutorial. 
 
-##### Step 1: Open Terminal and install git
+#### Step 1: Open Terminal and install git
 
 Open the Terminal application on your Mac. You can find it in the `/Applications/Utilities/` folder, or you can search for it using Spotlight (`Cmd + Space`) and install git if not installed already using `brew install git`
 
