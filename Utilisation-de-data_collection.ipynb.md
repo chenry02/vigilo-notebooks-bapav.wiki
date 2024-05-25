@@ -27,7 +27,7 @@ La fonction `data_collection` est définie pour collecter les données depuis l'
 La fonction `fetch_poi_data` utilise l'API Overpass pour récupérer les données des points d'intérêt dans une zone spécifiée par un bounding box (défini par `central_lat`, `central_lon`, et `delta`). La fonction `process_poi_data` traite ces données pour extraire les informations pertinentes et les stocker dans un dictionnaire qui est ensuite converti en DataFrame `df_poi`.
 
 ## Sauvegarde des Données
-Les DataFrames contenant les données des incidents (`df`) et des points d'intérêt (`df_poi`) sont sauvegardés dans des fichiers CSV pour une utilisation ultérieure.
+Les DataFrames contenant les données des incidents (`df_incidents`) et des points d'intérêt (`df_poi`) sont sauvegardés dans des fichiers CSV pour une utilisation ultérieure.
 
 ## Résumé
 Ce notebook permet de collecter, filtrer et analyser des données provenant de multiples API pour diverses localisations et catégories d'incidents, ainsi que de récupérer et traiter des données sur les points d'intérêt dans une zone géographique définie. Les données sont ensuite sauvegardées dans des fichiers CSV pour faciliter les analyses et l'exploitation future.
