@@ -1,5 +1,3 @@
-# Wiki du notebook data_collection.ipynb
-
 Ce notebook Python est conçu pour extraire, traiter et analyser des données de diverses sources API, principalement axées sur les incidents et les points d'intérêt (POI) dans différentes localisations. Les bibliothèques utilisées incluent `requests` pour les requêtes HTTP, `json` pour la manipulation des données JSON, `pandas` pour la gestion des DataFrames, `overpy` pour l'interaction avec l'API Overpass d'OpenStreetMap, et `geopy` pour les calculs de distances géographiques.
 
 ## Importation des Bibliothèques
