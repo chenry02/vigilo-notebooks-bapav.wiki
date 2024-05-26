@@ -9,7 +9,7 @@ Un dictionnaire `dict_association_localisation` est défini pour mapper diverses
 ## Récupération des Catégories
 Les catégories disponibles sont récupérées depuis une API et converties en un dictionnaire `categories_dict`. Ce dictionnaire est ensuite transformé en DataFrame `df_categories` pour faciliter l'affichage et la manipulation.
 
-## Points d'Intérêt (POI)
+## Stockage des types de Points d'Intérêt (POI)
 Un dictionnaire `poi_dict` est créé pour mapper les points d'intérêt à leurs identifiants OpenStreetMap (OSM). Ce dictionnaire est également converti en DataFrame `df_poi` pour une meilleure gestion des données.
 
 ## Filtres de Recherche
@@ -23,8 +23,8 @@ Plusieurs filtres de recherche sont définis pour affiner les données :
 ## Fonction de Collecte des Données
 La fonction `data_collection` est définie pour collecter les données depuis l'API en fonction des filtres spécifiés. Les données sont chargées dans un DataFrame pandas, et les colonnes pertinentes sont renommées et filtrées par dates si nécessaire.
 
-## Récupération et Traitement des Données POI
-La fonction `fetch_poi_data` utilise l'API Overpass pour récupérer les données des points d'intérêt dans une zone spécifiée par un bounding box (défini par `central_lat`, `central_lon`, et `delta`). La fonction `process_poi_data` traite ces données pour extraire les informations pertinentes et les stocker dans un dictionnaire qui est ensuite converti en DataFrame `df_poi`.
+## Récupération et Traitement des Données des POI effectifs
+La fonction `fetch_poi_data` utilise l'API Overpass pour récupérer les données des points d'intérêt dans une zone spécifiée par une bounding box (défini par `central_lat`, `central_lon`, et `delta`). La fonction `process_poi_data` traite ces données pour extraire les informations pertinentes et les stocker dans un dictionnaire qui est ensuite converti en DataFrame `df_poi`. De cette manière, à partir du dataframe qui stocke les différents types de points d'intérêt possibles dans une ville, on récupère les informations (coordonées GPS, nom) sur les points d'intérêt effectivement existents dans la zone requêtée.
 
 ## Sauvegarde des Données
 Les DataFrames contenant les données des incidents (`df_incidents`) et des points d'intérêt (`df_poi`) sont sauvegardés dans des fichiers CSV pour une utilisation ultérieure.
