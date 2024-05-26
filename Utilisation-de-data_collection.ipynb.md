@@ -10,7 +10,7 @@ Un dictionnaire `dict_association_localisation` est défini pour mapper diverses
 Les catégories disponibles sont récupérées depuis une API et converties en un dictionnaire `categories_dict`. Ce dictionnaire est ensuite transformé en DataFrame `df_categories` pour faciliter l'affichage et la manipulation.
 
 ## Stockage des types de Points d'Intérêt (POI)
-Un dictionnaire `poi_dict` est créé pour mapper les points d'intérêt à leurs identifiants OpenStreetMap (OSM). Ce dictionnaire est également converti en DataFrame `df_poi` pour une meilleure gestion des données.
+Un dictionnaire `poi_dict` est créé pour stocker manuellement les différents types de points d'intérêt possibles. Ce dictionnaire est ensuite converti en DataFrame `df_poi` pour pourvoir le manipuler plus facilement.
 
 ## Filtres de Recherche
 Plusieurs filtres de recherche sont définis pour affiner les données :
